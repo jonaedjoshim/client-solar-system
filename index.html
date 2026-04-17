@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System 3D - Scientific Accuracy</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <div id="canvas">
+        <div id="scene">
+            <div class="solar">
+                <div class="sun" onclick="showPopup('sun')"></div>
+                <div class="orbit" style="width:160px;height:160px">
+                    <div class="planet-wrap" style="--r:80px;animation-duration:8s">
+                        <div class="planet"
+                            style="--d:10px;--bg:radial-gradient(circle,#aaa,#444);--glow:0 0 5px rgba(255,255,255,0.2)"
+                            onclick="showPopup('mercury')"></div>
+                    </div>
+                </div>
+                <div class="orbit" style="width:230px;height:230px">
+                    <div class="planet-wrap" style="--r:115px;animation-duration:12s">
+                        <div class="planet"
+                            style="--d:15px;--bg:radial-gradient(circle,#e8c97a,#8a6820);--glow:0 0 8px rgba(240,190,80,0.3)"
+                            onclick="showPopup('venus')"></div>
+                    </div>
+                </div>
+                <div class="orbit" style="width:310px;height:310px">
+                    <div class="planet-wrap" style="--r:155px;animation-duration:18s">
+                        <div class="planet"
+                            style="--d:16px;--bg:radial-gradient(circle,#2a6fbf,#0d2e55);--glow:0 0 10px rgba(60,140,230,0.4)"
+                            onclick="showPopup('earth')"></div>
+                    </div>
+                </div>
+                <div class="orbit" style="width:390px;height:390px">
+                    <div class="planet-wrap" style="--r:195px;animation-duration:25s">
+                        <div class="planet"
+                            style="--d:13px;--bg:radial-gradient(circle,#d96040,#5c1508);--glow:0 0 8px rgba(210,80,40,0.3)"
+                            onclick="showPopup('mars')"></div>
+                    </div>
+                </div>
+                <div class="orbit" style="width:500px;height:500px">
+                    <div class="planet-wrap" style="--r:250px;animation-duration:40s">
+                        <div class="planet"
+                            style="--d:35px;--bg:radial-gradient(circle,#d9b07a,#7a5028);--glow:0 0 12px rgba(200,150,80,0.3)"
+                            onclick="showPopup('jupiter')"></div>
+                    </div>
+                </div>
+                <div class="orbit" style="width:610px;height:610px">
+                    <div class="planet-wrap" style="--r:305px;animation-duration:55s">
+                        <div class="planet"
+                            style="--d:30px;--bg:radial-gradient(circle,#d4b875,#6a5525);--glow:0 0 10px rgba(210,180,100,0.3)"
+                            onclick="showPopup('saturn')">
+                            <div class="saturn-ring"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="orbit" style="width:710px;height:710px">
+                    <div class="planet-wrap" style="--r:355px;animation-duration:75s">
+                        <div class="planet"
+                            style="--d:24px;--bg:radial-gradient(circle,#88cece,#245858);--glow:0 0 10px rgba(100,210,210,0.3)"
+                            onclick="showPopup('uranus')"></div>
+                    </div>
+                </div>
+                <div class="orbit" style="width:810px;height:810px">
+                    <div class="planet-wrap" style="--r:405px;animation-duration:100s">
+                        <div class="planet"
+                            style="--d:22px;--bg:radial-gradient(circle,#4060d8,#0c1860);--glow:0 0 10px rgba(80,100,230,0.3)"
+                            onclick="showPopup('neptune')"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="popup-bg" id="popupBg" onclick="if(event.target===this)closePopup()">
+        <div class="popup">
+            <div class="popup-icon" id="pi"></div>
+            <div class="popup-name" id="pn"></div>
+            <div class="popup-type" id="pt"></div>
+            <div class="stats" id="ps"></div>
+            <div class="popup-desc" id="pd"></div>
+            <button class="close-btn" onclick="closePopup()">BACK TO SPACE</button>
+        </div>
+    </div>
+
+    <script src="scripts/script.js"></script>
+
+</body>
+
+</html>
